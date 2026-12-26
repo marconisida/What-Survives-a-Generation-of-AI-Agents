@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the paper using its Zenodo DOI."
+title: "What Survives a Generation of AI Agents?"
+authors:
+  - family-names: "Nisida"
+    given-names: "Marco"
+  - family-names: "Nisida"
+    given-names: "Fausto Augusto"
+url: "https://github.com/marconisida/What-Survives-a-Generation-of-AI-Agents"
+version: "1.0"
+date-released: "2026-12-25"
+doi: "10.5281/zenodo.25622621"
+preferred-citation:
+  type: report
+  title: "What Survives a Generation of AI Agents?"
+  authors:
+    - family-names: "Nisida"
+      given-names: "Marco"
+    - family-names: "Nisida"
+      given-names: "Fausto Augusto"
+  year: 2026
+  version: "1.0"
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25622621"
